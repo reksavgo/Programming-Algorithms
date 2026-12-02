@@ -1,6 +1,6 @@
-public class urutkanNIlai  {
+public class urutkanNIlai {
     public static void main(String[] args) {
-        int[] nilai = {76, 90, 65, 88, 72};
+        int[] nilai = { 76, 90, 65, 88, 72 };
 
         System.out.print("Data sebelum diurutkan : ");
         tampilkanArray(nilai);
